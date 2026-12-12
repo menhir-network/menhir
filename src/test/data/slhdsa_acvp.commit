@@ -1,0 +1,3 @@
+usnistgov/ACVP-Server commit 975de31eb83d87039ec88934fdc47d8c312b892d
+files: gen-val/json-files/SLH-DSA-{keyGen,sigGen,sigVer}-FIPS205 (internalProjection.json; sigGen joins prompt.json + expectedResults.json)
+filter: build/slhdsa_filter.py, parameter set SLH-DSA-SHA2-192s, pre-hash groups dropped

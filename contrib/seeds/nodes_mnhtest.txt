@@ -1,0 +1,6 @@
+# Fixed seeds of the Menhir test chain (tmnh), compiled by contrib/seeds/generate-seeds.py into
+# chainparams_seed_mnhtest (MNH-13.2). One endpoint per line: <ip>:<port>, [<ipv6>]:<port>,
+# <onion>.onion:<port> or <i2p>.b32.i2p:<port>. Lines starting with # are comments.
+# Live testnet endpoints (MNH-13.6, #6542): seed1 (ns1) and services/seed2 (ns2), P2P port 29335.
+51.161.178.212:29335
+77.216.234.135:29335

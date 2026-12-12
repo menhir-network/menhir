@@ -1,0 +1,5 @@
+# The slow Python suites of contrib/menhir: contrib/menhir/python-suites.sh --slow runs each one through
+# run-python-suite.sh. Every other suite is in python-suites-fast.txt (ctest, label menhir-python).
+# contrib/menhir/check_python_gate.py fails when a suite is in neither list or in both. The times are wall times on
+# this host (load 8 to 13); the reason of each follows the path.
+contrib/menhir/crash_recovery_nodes_test.py  # 190 s; the node tests of crash_recovery.py, real menhird nodes and short runs on a leased window (ctest runs it too, label menhir-nodes)

@@ -1,0 +1,77 @@
+{
+  "about": "Real node answers for the submit-path routing tests of contrib/menhir/test_stratum_aux.py. Every value is a reply of a regtest or mnhregtest node started for the recording, unedited, except createslhdsakey, of which only address and scriptPubKey are kept (the test does not read the key).",
+  "recorded": "2026-12-06",
+  "commands": [
+    "parent: <worktree>/build/bin/bitcoind -regtest -datadir=<outdir>/parent -rpcport=<port> -listen=0 -rpcbind=127.0.0.1 -rpcallowip=127.0.0.1 -dnsseed=0 -fixedseeds=0 -discover=0 -natpmp=0 -listenonion=0",
+    "aux: <worktree>/build/bin/bitcoind -chain=mnhregtest -datadir=<outdir>/aux -rpcport=<port> -listen=0 -rpcbind=127.0.0.1 -rpcallowip=127.0.0.1 -dnsseed=0 -fixedseeds=0 -discover=0 -natpmp=0 -listenonion=0",
+    "parent: bitcoin-cli -regtest -rpcport=<port> createwallet payout",
+    "parent: bitcoin-cli -rpcwallet=payout getnewaddress \"\" bech32",
+    "parent: bitcoin-cli generatetoaddress 1 <payout address>",
+    "parent: bitcoin-cli getblockhash 1; getblockheader <hash> false; getblockheader <hash>",
+    "parent: bitcoin-cli getblock <hash> 0; bitcoin-cli submitblock <block 1 hex> (a block the node has: real refusal)",
+    "parent: bitcoin-cli getblocktemplate '{\"rules\":[\"segwit\"]}'",
+    "aux: bitcoin-cli -chain=mnhregtest createslhdsakey   (kept: address and scriptPubKey only; the key material is not recorded)",
+    "aux: bitcoin-cli -chain=mnhregtest generatetodescriptor 1 raw(<aux scriptPubKey>)",
+    "aux: bitcoin-cli -chain=mnhregtest createauxblock <aux P2MR address>"
+  ],
+  "parent": {
+    "chain": "regtest",
+    "payout_address": "bcrt1q846lk0m2x6el8hkkqexpmraqnzs65x6gfsqcqp",
+    "payout_script": "00143d75fb3f6a36b3f3ded6064c1d8fa098a1aa1b48",
+    "block_1": {
+      "hash": "0736a4cc86a900b9650077e078dad77d45ddc2155a2a786ff3333a047273e639",
+      "header": "0000002006226e46111a0b59caaf126043eb5bbf28c34f3a5e332a1fc7b2b73cf188910fa989b58e694a8a78cfa5cd540118f399e089346dd38d34e1626f127d308233758948156bffff7f2003000000"
+    },
+    "getblocktemplate": {
+      "capabilities": [
+        "proposal"
+      ],
+      "version": 536870912,
+      "rules": [
+        "csv",
+        "!segwit",
+        "taproot"
+      ],
+      "vbavailable": {},
+      "vbrequired": 0,
+      "previousblockhash": "0736a4cc86a900b9650077e078dad77d45ddc2155a2a786ff3333a047273e639",
+      "transactions": [],
+      "coinbaseaux": {},
+      "coinbasevalue": 5000000000,
+      "longpollid": "0736a4cc86a900b9650077e078dad77d45ddc2155a2a786ff3333a047273e6392",
+      "target": "7fffff0000000000000000000000000000000000000000000000000000000000",
+      "mintime": 1796556938,
+      "mutable": [
+        "time",
+        "transactions",
+        "prevblock"
+      ],
+      "noncerange": "00000000ffffffff",
+      "sigoplimit": 80000,
+      "sizelimit": 4000000,
+      "weightlimit": 4000000,
+      "curtime": 1796556938,
+      "bits": "207fffff",
+      "height": 2,
+      "default_witness_commitment": "6a24aa21a9ede2f61c3f71d1defd3fa999dfa36953755c690689799962b48bebd836974e8cf9"
+    },
+    "refusal_of_block_1": {
+      "call": "submitblock <block 1 hex>",
+      "answer": "duplicate"
+    }
+  },
+  "aux": {
+    "chain": "mnhregtest",
+    "address": "mnhrt1zuqvy7vnjwent8tga2u85l2mlt00ptcj83yg2tcw6cac65kglul5qlmjpv5",
+    "scriptPubKey": "5220e0184f32727666b3ad1d570f4fab7f5bde15e2478910a5e1dac771aa591fe7e8",
+    "createauxblock": {
+      "hash": "6bf53013023cf08f9f1e3c2072706843580e2ff86ca3b2be317a791147dd9aa5",
+      "chainid": 19921,
+      "previousblockhash": "5d7cd489d1e75006e1855dfe75b9d87c201e1fa91ffe2a063a129356212d9eb5",
+      "coinbasevalue": 5000000000,
+      "bits": "207fffff",
+      "height": 2,
+      "_target": "0000000000000000000000000000000000000000000000000000000000ffff7f"
+    }
+  }
+}

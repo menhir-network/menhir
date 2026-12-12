@@ -1,0 +1,6 @@
+ACVP-Server commit 975de31eb83d87039ec88934fdc47d8c312b892d
+Byte-aligned AFT and VOT samples spanning each rate; fields retained from internal projections.
+b0521468a178f7fd362d63319aa69b708885d08f0c71cee99ac70729f5bdf64b  gen-val/json-files/SHA3-512-2.0/internalProjection.json
+ec2f9da6b146ae58fde2b73e552d3b29753fdfce7e05fbbb66329a075fa5d103  gen-val/json-files/SHAKE-128-1.0/internalProjection.json
+94d0992ed2acbebe45f359cb1ffaceaf881a170339935ba9d2d36c8388005d26  gen-val/json-files/SHAKE-256-1.0/internalProjection.json
+e3bca87c236fa4e2a58f17f16ef4516deeaa3e73302d6d17493fae0c2bb22c9d  sha3_acvp.json

@@ -1,0 +1,27 @@
+01:32:58 192.0.2.238:57791 -- connected
+01:32:58 192.0.2.238:57791 -> {"id": 1, "method": "mining.subscribe", "params": ["Miner/BM1366"]}
+01:32:58 192.0.2.238:57791 <- {"id":1,"result":[[["mining.set_difficulty","00000001"],["mining.notify","00000001"]],"00000001",4],"error":null}
+01:32:58 192.0.2.238:57791 -> {"id": 2, "method": "mining.configure", "params": [["version-rolling"], {"version-rolling.mask": "ffffffff"}]}
+01:32:58 192.0.2.238:57791 <- {"id":2,"result":{"version-rolling":true,"version-rolling.mask":"1fffe000"},"error":null}
+01:32:58 192.0.2.238:57791 -> {"id": 3, "method": "mining.suggest_difficulty", "params": [1000]}
+01:32:58 192.0.2.238:57791 <- {"id":3,"result":true,"error":null}
+01:32:58 192.0.2.238:57791 -> {"id": 4, "method": "mining.authorize", "params": ["lv07.1", "x"]}
+01:32:58 192.0.2.238:57791 <- {"id":4,"result":true,"error":null}
+01:32:58 192.0.2.238:57791 <- {"id":null,"method":"mining.set_difficulty","params":[1000.0]}
+01:32:58 192.0.2.238:57791 <- {"id":null,"method":"mining.notify","params":["2","c66cf71d5b23551825be9e5de91d55ce0178f63c778989658c9027a40000002f","02000000010000000000000000000000000000000000000000000000000000000000000000ffffffff0a011f","ffffffff0200f2052a0100000022522097fc452695c7712ee2e15b2a538f774196aa08a3a81770ec301a7dce52e29ed90000000000000000266a24aa21a9ede2f61c3f71d1defd3fa999dfa36953755c690689799962b48bebd836974e8cf900000000",[],"20000000","1d5f2ebd","6b0cc42c",true]}
+01:32:58 192.0.2.238:57791 -> {"id": 5, "method": "mining.submit", "params": ["lv07.1", "2", "00000000", "6b0cc42c", "034501b0", "024a6000"]}
+01:32:58 192.0.2.238:57791 <- {"id":5,"result":null,"error":[20,"version outside negotiated mask",null]}
+01:33:00 192.0.2.238:57791 -> {"id": 6, "method": "mining.submit", "params": ["lv07.1", "2", "00000000", "6b0cc42c", "c89b0300", "115bc000"]}
+01:33:00 192.0.2.238:57791 <- {"id":6,"result":null,"error":[20,"version outside negotiated mask",null]}
+01:33:02 192.0.2.238:57791 -> {"id": 7, "method": "mining.submit", "params": ["lv07.1", "2", "01000000", "6b0cc42c", "0e120632", "1049c000"]}
+01:33:02 192.0.2.238:57791 <- {"id":7,"result":null,"error":[20,"version outside negotiated mask",null]}
+01:33:04 192.0.2.238:57791 -> {"id": 8, "method": "mining.submit", "params": ["lv07.1", "2", "02000000", "6b0cc42c", "a5c20378", "0a4d8000"]}
+01:33:04 192.0.2.238:57791 <- {"id":8,"result":null,"error":[20,"version outside negotiated mask",null]}
+01:33:14 192.0.2.238:57791 -> {"id": 9, "method": "mining.submit", "params": ["lv07.1", "2", "07000000", "6b0cc42c", "a03502ae", "09a78000"]}
+01:33:14 192.0.2.238:57791 <- {"id":9,"result":null,"error":[20,"version outside negotiated mask",null]}
+01:33:18 192.0.2.238:57791 -> {"id": 10, "method": "mining.submit", "params": ["lv07.1", "2", "09000000", "6b0cc42c", "ae6c060e", "05e96000"]}
+01:33:18 192.0.2.238:57791 <- {"id":10,"result":null,"error":[20,"version outside negotiated mask",null]}
+01:33:21 192.0.2.238:57791 -> {"id": 11, "method": "mining.submit", "params": ["lv07.1", "2", "0a000000", "6b0cc42c", "e5b905da", "0aaf2000"]}
+01:33:21 192.0.2.238:57791 <- {"id":11,"result":null,"error":[20,"version outside negotiated mask",null]}
+01:33:24 192.0.2.238:57791 -> {"id": 12, "method": "mining.submit", "params": ["lv07.1", "2", "0b000000", "6b0cc42c", "4f1b0580", "10a90000"]}
+01:33:24 192.0.2.238:57791 <- {"id":12,"result":null,"error":[20,"version outside negotiated mask",null]}

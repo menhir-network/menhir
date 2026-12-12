@@ -1,0 +1,586 @@
+{
+ "description": "MNH-8.2 hardened-only SLH-DSA derivation (ADR 0015). Independent re-derivation: hd_derive.py.",
+ "wordlist_sha256": "2f5eed53a4727b4bf8880d8f3f199efc90e58503646d9ff8eff3a2ed3b24dbda",
+ "masters": {
+  "zero": {
+   "k": "d7d81defd6d835b2360c68a7a29d174ae3909a864f1450ef283039a39e732f6e",
+   "c": "2776cd4d8a2877c15815a6925dfac64e1927a0f8ea728801569c4c2b2cde5636",
+   "master_main": "29BWKBsLS43baYN14ytJK7dLsEpAeXmVoFPo2CU6zzsgLgQ87jdrss3y5neDW9oxkXzPVb8oYDhnrXiy7mXjnP12y8MAG7Sb4yX",
+   "master_test": "29BWKCSpySU1cakStYgREJFZGLNd8WXdcYvG4pjZVAnEmux18w22kcNSFg3s8kcSxkSp9D4wbVmfu4q7tRguiBFwYPt56xUwbeA",
+   "identity_main": "4qnZYLSfCFSCNgwpQMFFQWcK4VroeR4YWV2JuDTLGLGXMpiuuxpLpb3",
+   "identity_test": "4qnZYNPQNUtEE7d3YApxK6EK1pTaZXgGABsBgrXSWUxRMUjJQZHNrpH"
+  },
+  "ff": {
+   "k": "658e6d0b83f1200e550ad02eb0cec624025c0d4532642b09aff07f3e2b43bcaf",
+   "c": "22615e5667872e484a58dcf5419ebda707a3c6ad6c19d6e1be5d57cf23f3b22d",
+   "master_main": "29BWKBcPDAr1fPS9XiX3X8QJk8R1JZdR5nAzWiaMURKXB1Hh8qUBtA4AeMGfQRMAdGdnCrLsEj4F6PeYGHDBAvdvaUGb416nre7",
+   "master_test": "29BWKCBskZGRhRpbMHKASK2X9DyTnYPYu5hTZLqoxbE5cEqaA2rMkuNdpEgK329eqV6CrUH1J1888vkh2wNM6itq9joVtotmkie",
+   "identity_main": "4qnZYKfAdqTLq6UCAVZNkSC17htis9SqkNG1iTCmfAe7ccC92pXrXm8",
+   "identity_test": "4qnZYMbup4uNgX9RJK95f1p152VVnG4ZQ56tW6GsuKL1cGCXXRdSX6d"
+  },
+  "random": {
+   "k": "24f566ee0ad78c5c4949ce9ebb5f6f59f01705a4744e15df5df60b980d777d10",
+   "c": "2312dedb4fd5af11a0f78ee4565b18935452e11d97efa7e0c52063d70843319a",
+   "master_main": "29BWKBTw3FTocvmLF8LTW9jYk3u7fhiHrcENUV2M5fc1rxdJEFUPcXRAqoy2p8oZeXHLStzSu4tLLtrudRAzax16jnCjqMJQwgn",
+   "master_test": "29BWKC3RadtDey9n4h8aRLMm99Ta9gURfukqX7HoZqWaJCBBFSrZVGje1hNgSjc3rjjm6WvaxLxDPRy4Q5LAWkG1K3jegD4iK7W",
+   "identity_main": "4qnZYKfMfXpwnP8xHhS5RmL1Vdb8EHo2mRawQWbAE3cdfaPbP288UCg",
+   "identity_test": "4qnZYMc6qmGydopBRX1nLLx1SxBu9QQkR8RpC9fGUCJXfEPysZFY3qT"
+  }
+ },
+ "cases": [
+  {
+   "id": "zero-A",
+   "entropy": "0000000000000000000000000000000000000000000000000000000000000000",
+   "mnemonic": "abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon art",
+   "path": "1024h/0h/0h/0h/0h",
+   "nodes": [
+    {
+     "depth": 1,
+     "index": "1024h",
+     "k": "2264d7471152c929acbb04bea4ec1558746fb9d4fa69a6de49ab58393b282f61",
+     "c": "d933c3f65b6149227720b1ba787c0b810d4d581cc0a8f1faf05a25ddb18de906"
+    },
+    {
+     "depth": 2,
+     "index": "0h",
+     "k": "9f1a7c37bcc0b74a8282276aaf5d89db0857cbe455f872319919f8611c4682dc",
+     "c": "32b63073bd355f55ae0735c4054c54df04f3be5caac4232ed8b6e4292ef9f4e5"
+    },
+    {
+     "depth": 3,
+     "index": "0h",
+     "k": "253b306386f9123a74073324e1ee4a50607c2e894bd8b2062076aa43fccfdad2",
+     "c": "40763820cb1b4d3e5c571fade559484c65a1cdcf1d70ab29bc38119d62b057d5"
+    },
+    {
+     "depth": 4,
+     "index": "0h",
+     "k": "98125204e9036be7ceb11bd27d444325cc015573abc78d842751babdb6cf7737",
+     "c": "fb1d00e63d01472026429e969cbd3c18a0d47474cacf184dde3666f55716ad6b"
+    },
+    {
+     "depth": 5,
+     "index": "0h",
+     "k": "49e00d31221819aeb84b01c3dcf95d4e3e16af8d84789a941f8a370811538de9",
+     "c": "5c33b2d2bc61712b6106028c9f576498476711ace3fc0fbf7a15216beafe94ee"
+    }
+   ],
+   "seed72": "5037f23f1517f9d1f0cad19d04cbb84a13327dcc81f1b2071de7c8179101d76ca19674c9e8c7b0913d08abc7aceeb3a10069a342c5ca2ebc8a68d34e5b2bd9950d07b3940cedb412",
+   "pubkey": "0069a342c5ca2ebc8a68d34e5b2bd9950d07b3940cedb41204a05019e77d00ada28248a168e0fb31ef95f31d98cf4961",
+   "p2mr_leaf_script": "31010069a342c5ca2ebc8a68d34e5b2bd9950d07b3940cedb41204a05019e77d00ada28248a168e0fb31ef95f31d98cf4961ac",
+   "root": "2f0714103547de5e59fac426851503efbccbdac1599c31a08d68969e30fd0cc3",
+   "address_main": "mnh1z9ur3gyp4gl09uk06csng29gra77vhkkptxwrrgyddztfuv8apnpsqtl8pp"
+  },
+  {
+   "id": "zero-B",
+   "entropy": "0000000000000000000000000000000000000000000000000000000000000000",
+   "mnemonic": "abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon art",
+   "path": "1024h/0h/0h/0h/2147483647h",
+   "nodes": [
+    {
+     "depth": 1,
+     "index": "1024h",
+     "k": "2264d7471152c929acbb04bea4ec1558746fb9d4fa69a6de49ab58393b282f61",
+     "c": "d933c3f65b6149227720b1ba787c0b810d4d581cc0a8f1faf05a25ddb18de906"
+    },
+    {
+     "depth": 2,
+     "index": "0h",
+     "k": "9f1a7c37bcc0b74a8282276aaf5d89db0857cbe455f872319919f8611c4682dc",
+     "c": "32b63073bd355f55ae0735c4054c54df04f3be5caac4232ed8b6e4292ef9f4e5"
+    },
+    {
+     "depth": 3,
+     "index": "0h",
+     "k": "253b306386f9123a74073324e1ee4a50607c2e894bd8b2062076aa43fccfdad2",
+     "c": "40763820cb1b4d3e5c571fade559484c65a1cdcf1d70ab29bc38119d62b057d5"
+    },
+    {
+     "depth": 4,
+     "index": "0h",
+     "k": "98125204e9036be7ceb11bd27d444325cc015573abc78d842751babdb6cf7737",
+     "c": "fb1d00e63d01472026429e969cbd3c18a0d47474cacf184dde3666f55716ad6b"
+    },
+    {
+     "depth": 5,
+     "index": "2147483647h",
+     "k": "7f63d57762ef150de20a304602170a55addcfd35cc286b674fed61dd654e7fa1",
+     "c": "b66b5f59b10eb0687f6d9e10071d15e316b34079b5d6d5b8d77a3dbf7f77404b"
+    }
+   ],
+   "seed72": "2e94bdca0baf8bcce0e2afb006e53d01f95f1f292307a5bba90d70dd944777dd3ba0e44faf3d946bc27725e59f09bdd5f4656934112864f1a3d2ab902a1a5af2bff2a9de487f4531",
+   "pubkey": "f4656934112864f1a3d2ab902a1a5af2bff2a9de487f4531c4bf3b961db265e962f726b066cff18d8c9937eb26e48bea",
+   "p2mr_leaf_script": "3101f4656934112864f1a3d2ab902a1a5af2bff2a9de487f4531c4bf3b961db265e962f726b066cff18d8c9937eb26e48beaac",
+   "root": "be6a35fd4e708b201a66d35f6e1e909abe176f21043cb9625b2bb0e731f22b01",
+   "address_main": "mnh1zhe4rtl2wwz9jqxnx6d0ku85sn2lpwmepqs7tjcjm9wcwwv0j9vqs5c5f64"
+  },
+  {
+   "id": "zero-C",
+   "entropy": "0000000000000000000000000000000000000000000000000000000000000000",
+   "mnemonic": "abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon art",
+   "path": "1024h/0h/1h/0h/0h",
+   "nodes": [
+    {
+     "depth": 1,
+     "index": "1024h",
+     "k": "2264d7471152c929acbb04bea4ec1558746fb9d4fa69a6de49ab58393b282f61",
+     "c": "d933c3f65b6149227720b1ba787c0b810d4d581cc0a8f1faf05a25ddb18de906"
+    },
+    {
+     "depth": 2,
+     "index": "0h",
+     "k": "9f1a7c37bcc0b74a8282276aaf5d89db0857cbe455f872319919f8611c4682dc",
+     "c": "32b63073bd355f55ae0735c4054c54df04f3be5caac4232ed8b6e4292ef9f4e5"
+    },
+    {
+     "depth": 3,
+     "index": "1h",
+     "k": "05b78af7c5e28470726f3cf165d28db7230452b804dfd7847daa4d76065ca903",
+     "c": "a33b8ca4820e5a305fb3ea1f97482c4698450897ad92b453b5afc6eb3e1e46b2"
+    },
+    {
+     "depth": 4,
+     "index": "0h",
+     "k": "84c1550a6ae496d00c12f1f4d2a8e49b13463b384fa10bb74e56371d627365f4",
+     "c": "1911bfdc870e1307d936c4cfa2a34e2ffa90f2f0db0de142b5372a07df285bf7"
+    },
+    {
+     "depth": 5,
+     "index": "0h",
+     "k": "c34d57473f6549589450d64987e90bdbae770a38e52212840603dab7fd30e9bc",
+     "c": "06ebff3dd691e597bc992366bd74b86ceb5420afc98daa464dab9cbdd01e8997"
+    }
+   ],
+   "seed72": "ce7d7a1999e42e4b79896ce7d4c70bcc7fdbfa89fbb8f679c7f9ac29a17ba5010b07fb56014a6f862c1c5deb7bb07420f68791bdede5e2cf4315ffb928488c181d0d7411e8618a53",
+   "pubkey": "f68791bdede5e2cf4315ffb928488c181d0d7411e8618a531b9037d7e60984d0311f1844910e8900c8ededfdca44a754",
+   "p2mr_leaf_script": "3101f68791bdede5e2cf4315ffb928488c181d0d7411e8618a531b9037d7e60984d0311f1844910e8900c8ededfdca44a754ac",
+   "root": "7f2da3c06ca4fdfc986d01092a26c20289cf4b3ea150f3ae800788877cd1fc4a",
+   "address_main": "mnh1z0uk68srv5n7lexrdqyyj5fkzq2yu7je759g08t5qq7ygwlx3l39qe4z0jk"
+  },
+  {
+   "id": "zero-D",
+   "entropy": "0000000000000000000000000000000000000000000000000000000000000000",
+   "mnemonic": "abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon art",
+   "path": "1024h/0h/0h/1h/5h",
+   "nodes": [
+    {
+     "depth": 1,
+     "index": "1024h",
+     "k": "2264d7471152c929acbb04bea4ec1558746fb9d4fa69a6de49ab58393b282f61",
+     "c": "d933c3f65b6149227720b1ba787c0b810d4d581cc0a8f1faf05a25ddb18de906"
+    },
+    {
+     "depth": 2,
+     "index": "0h",
+     "k": "9f1a7c37bcc0b74a8282276aaf5d89db0857cbe455f872319919f8611c4682dc",
+     "c": "32b63073bd355f55ae0735c4054c54df04f3be5caac4232ed8b6e4292ef9f4e5"
+    },
+    {
+     "depth": 3,
+     "index": "0h",
+     "k": "253b306386f9123a74073324e1ee4a50607c2e894bd8b2062076aa43fccfdad2",
+     "c": "40763820cb1b4d3e5c571fade559484c65a1cdcf1d70ab29bc38119d62b057d5"
+    },
+    {
+     "depth": 4,
+     "index": "1h",
+     "k": "d285a3c83c1370bee21757af382d1d6374be25ccd77f09203cbf3dea50141cf2",
+     "c": "757611a45dc7254a9fd5d5e7e77a2b9ecdbe1f312cfaa3a473cdca3f21d18a15"
+    },
+    {
+     "depth": 5,
+     "index": "5h",
+     "k": "343b5edb9da1355456b9c1022bea337140b8333ca90992bc050c91cfac8ea192",
+     "c": "f5c74a2ebe4f547d7396055028016bfbe325c423ce5f756bab4200d453c0b5ed"
+    }
+   ],
+   "seed72": "8987123cfcbcd7d1c92c448202693dc7e547e3eddb881706e3be881ba42ddc60481cfb714594017112ffee86d8534765cfdef5168a63a21c2a9eb845aa41dbede8fc9c8bec511329",
+   "pubkey": "cfdef5168a63a21c2a9eb845aa41dbede8fc9c8bec511329317b683cd056f5070a6de742b3f9b633a2abd5a4d3f248f7",
+   "p2mr_leaf_script": "3101cfdef5168a63a21c2a9eb845aa41dbede8fc9c8bec511329317b683cd056f5070a6de742b3f9b633a2abd5a4d3f248f7ac",
+   "root": "76e5b6ce1d295e5e5e72bbec14613710aa303392908d56aeac8e87696650d374",
+   "address_main": "mnh1zwmjmdnsa9909uhnjh0kpgcfhzz4rqvujjzx4dt4v36rkjejs6d6qwjndna"
+  },
+  {
+   "id": "ff-A",
+   "entropy": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+   "mnemonic": "zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo vote",
+   "path": "1024h/0h/0h/0h/0h",
+   "nodes": [
+    {
+     "depth": 1,
+     "index": "1024h",
+     "k": "2214ae575e11c804aec31964dc87f01d8e1b22c80e9dc1a83c5a21f31177bf67",
+     "c": "df2889c137a856428f218fcb1cea171a47fc18e916926694d2c31f9f8528af92"
+    },
+    {
+     "depth": 2,
+     "index": "0h",
+     "k": "d95a3c3434d30df6142c75276a748c2d71c711a333542c47ec6251cdf03e6d4b",
+     "c": "2bf3b7fa722497abe3b26bead10aac8a7989dc8d4a7661a555f6a4102affac73"
+    },
+    {
+     "depth": 3,
+     "index": "0h",
+     "k": "b510f5badfd7b3cd173506412145560026961a852002c1b16f0f2c4025ba09fc",
+     "c": "560dc3207259068a60ce3eba5992bf9d2d2a7116165a20b0ab453ceacf0d0c9a"
+    },
+    {
+     "depth": 4,
+     "index": "0h",
+     "k": "fbce1785e0c461021e155e18183a4bf59f10362f1667df138b736c802dacfb3b",
+     "c": "5dc437d92c9a59b975d6b2c61a6ecc70340d0d7284807b527b3f08faf7293fb3"
+    },
+    {
+     "depth": 5,
+     "index": "0h",
+     "k": "81c78d0a008be1e3ceb910cd45e5753d67bfe6f89fd12d8f2267b0aa445485d2",
+     "c": "a2fb67da007b868a879119c0c4908a62650c0fd22137374a249a276a0774f598"
+    }
+   ],
+   "seed72": "5bbb9bf1c3c96afc99a794877cd11a06b2841c3707129b47d39e3d159e8346b0379e7f4db431c0e6c778d44da1fd5f7d9940f57519d0771a870eb841a3542329f58d78189711b962",
+   "pubkey": "9940f57519d0771a870eb841a3542329f58d78189711b9627f0615af71c949af8ae1199ae1b369b68fccd1b483ad1bf4",
+   "p2mr_leaf_script": "31019940f57519d0771a870eb841a3542329f58d78189711b9627f0615af71c949af8ae1199ae1b369b68fccd1b483ad1bf4ac",
+   "root": "a5c0343d8914ea47de14dec6c312d63c507e271a45ad670be6de644ef3aec242",
+   "address_main": "mnh1z5hqrg0vfzn4y0hs5mmrvxykk83g8ufc6gkkkwzlxmejyauawcfpqsr9444"
+  },
+  {
+   "id": "ff-B",
+   "entropy": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+   "mnemonic": "zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo vote",
+   "path": "1024h/0h/0h/0h/2147483647h",
+   "nodes": [
+    {
+     "depth": 1,
+     "index": "1024h",
+     "k": "2214ae575e11c804aec31964dc87f01d8e1b22c80e9dc1a83c5a21f31177bf67",
+     "c": "df2889c137a856428f218fcb1cea171a47fc18e916926694d2c31f9f8528af92"
+    },
+    {
+     "depth": 2,
+     "index": "0h",
+     "k": "d95a3c3434d30df6142c75276a748c2d71c711a333542c47ec6251cdf03e6d4b",
+     "c": "2bf3b7fa722497abe3b26bead10aac8a7989dc8d4a7661a555f6a4102affac73"
+    },
+    {
+     "depth": 3,
+     "index": "0h",
+     "k": "b510f5badfd7b3cd173506412145560026961a852002c1b16f0f2c4025ba09fc",
+     "c": "560dc3207259068a60ce3eba5992bf9d2d2a7116165a20b0ab453ceacf0d0c9a"
+    },
+    {
+     "depth": 4,
+     "index": "0h",
+     "k": "fbce1785e0c461021e155e18183a4bf59f10362f1667df138b736c802dacfb3b",
+     "c": "5dc437d92c9a59b975d6b2c61a6ecc70340d0d7284807b527b3f08faf7293fb3"
+    },
+    {
+     "depth": 5,
+     "index": "2147483647h",
+     "k": "3265b7711ab381832a8ecd92ef45e3589c2e0a128be18328b3f274ae41da885d",
+     "c": "bb583d7b235466c86c958c347e79fdf2caba646b7674431297f903ec4e7b0a86"
+    }
+   ],
+   "seed72": "2e404cab2566e2a7842c74ea590addfb6580fa09263b06afac9f773fe3317f478fc5c3f54fc265cc7ed1637e9be62df91c617a91f372797e77c4464fb5170e041500a4db2a41780f",
+   "pubkey": "1c617a91f372797e77c4464fb5170e041500a4db2a41780f60bdb4b30a9ea67ae977d1eb46fea968547bb219fe181e66",
+   "p2mr_leaf_script": "31011c617a91f372797e77c4464fb5170e041500a4db2a41780f60bdb4b30a9ea67ae977d1eb46fea968547bb219fe181e66ac",
+   "root": "57e41611d44af4e22b3e8fd0e1ec9dfa4f6c101f8a0596a2e546bd3507e9adfe",
+   "address_main": "mnh1z2ljpvyw5ft6wy2e73lgwrmyalf8kcyql3gzedgh9g67n2plf4hlqu77ycq"
+  },
+  {
+   "id": "ff-C",
+   "entropy": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+   "mnemonic": "zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo vote",
+   "path": "1024h/0h/1h/0h/0h",
+   "nodes": [
+    {
+     "depth": 1,
+     "index": "1024h",
+     "k": "2214ae575e11c804aec31964dc87f01d8e1b22c80e9dc1a83c5a21f31177bf67",
+     "c": "df2889c137a856428f218fcb1cea171a47fc18e916926694d2c31f9f8528af92"
+    },
+    {
+     "depth": 2,
+     "index": "0h",
+     "k": "d95a3c3434d30df6142c75276a748c2d71c711a333542c47ec6251cdf03e6d4b",
+     "c": "2bf3b7fa722497abe3b26bead10aac8a7989dc8d4a7661a555f6a4102affac73"
+    },
+    {
+     "depth": 3,
+     "index": "1h",
+     "k": "ce32cd4c24a1d4edf2e085e0cdc44aafc4055882856191fe1229abf3ad9ef7b2",
+     "c": "b54a386985d1f0fce6dd3ac9858a52d4986730bf2ea1876b8edbbec68a418b54"
+    },
+    {
+     "depth": 4,
+     "index": "0h",
+     "k": "bf19a850a0d5ad812e171dc6623e85efdce3b1fc755190dd523bb0f40f237d0a",
+     "c": "6bc9405ee8adf833bf94ce54d9319558f7d9fcfc6ffd3fa7ce677bbbd46b8578"
+    },
+    {
+     "depth": 5,
+     "index": "0h",
+     "k": "efe80023ebce2d36c0d9c0e38731047a0861e0ed659bd4ec39a51873ebcaf0aa",
+     "c": "2d24611287ec7299cd74a088f21a4b4023dd041e4b708f5e7a71455a0843881e"
+    }
+   ],
+   "seed72": "ddeac437753ad0dd5986a433eed5248d12b7ccd86ce09edd09755cf001f97a1feabf3eab271db39c74f9ea7b277db5c26dcbece1aa977511e613a7f25b4b7a34a654c378959c0f61",
+   "pubkey": "6dcbece1aa977511e613a7f25b4b7a34a654c378959c0f619c215e03d5068e6b97ffdb92607dab6862b51dd6a0e6e8c1",
+   "p2mr_leaf_script": "31016dcbece1aa977511e613a7f25b4b7a34a654c378959c0f619c215e03d5068e6b97ffdb92607dab6862b51dd6a0e6e8c1ac",
+   "root": "776c8065147346377f011a8865afa1655d2004f7c0579b72a2716dd72168a499",
+   "address_main": "mnh1zwakgqeg5wdrrwlcpr2yxttapv4wjqp8hcpteku4zw9kawgtg5jvsqfusnh"
+  },
+  {
+   "id": "ff-D",
+   "entropy": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+   "mnemonic": "zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo zoo vote",
+   "path": "1024h/0h/0h/1h/5h",
+   "nodes": [
+    {
+     "depth": 1,
+     "index": "1024h",
+     "k": "2214ae575e11c804aec31964dc87f01d8e1b22c80e9dc1a83c5a21f31177bf67",
+     "c": "df2889c137a856428f218fcb1cea171a47fc18e916926694d2c31f9f8528af92"
+    },
+    {
+     "depth": 2,
+     "index": "0h",
+     "k": "d95a3c3434d30df6142c75276a748c2d71c711a333542c47ec6251cdf03e6d4b",
+     "c": "2bf3b7fa722497abe3b26bead10aac8a7989dc8d4a7661a555f6a4102affac73"
+    },
+    {
+     "depth": 3,
+     "index": "0h",
+     "k": "b510f5badfd7b3cd173506412145560026961a852002c1b16f0f2c4025ba09fc",
+     "c": "560dc3207259068a60ce3eba5992bf9d2d2a7116165a20b0ab453ceacf0d0c9a"
+    },
+    {
+     "depth": 4,
+     "index": "1h",
+     "k": "56e304576a060cec3eccea4eb7f5f386417cb454416de39c6c29e22340eecb53",
+     "c": "101ebfbab1d742851906730f2a46cc081135e8cb74130521c0a7ccf862cb0e2e"
+    },
+    {
+     "depth": 5,
+     "index": "5h",
+     "k": "6465eaa21c9866943fdb61f19d68e1325295fde62269a169e3d59f1bb99a8eab",
+     "c": "1f2a4d095b94a63671cc12b7d710f84b16fdb741c76d7ce306cfe006afd495b0"
+    }
+   ],
+   "seed72": "1eeecece62caa1d0feb348b6efd95707003ce9920b02729cb4ab539355eaed843ad4a8478d5cd0b0905066c6433d550a1418a979f27779e4d8a3c18c97c5653b3410111912e5842f",
+   "pubkey": "1418a979f27779e4d8a3c18c97c5653b3410111912e5842f7ae1bd179288e0098a0040b394bbbf0c93b2bea30263005f",
+   "p2mr_leaf_script": "31011418a979f27779e4d8a3c18c97c5653b3410111912e5842f7ae1bd179288e0098a0040b394bbbf0c93b2bea30263005fac",
+   "root": "6b0e3266afba4cf4ce8b660dd2c656f90d2a01ad3df68e1c58dbbf6e094df61c",
+   "address_main": "mnh1zdv8rye40hfx0fn5tvcxa93jklyxj5qdd8hmgu8zcmwlkuz2d7cwq9fgs3s"
+  },
+  {
+   "id": "random-A",
+   "entropy": "ac79d1594bb735273ba4d0ab328c41196f3921a3f1bd56ac32433bdb086f0818",
+   "mnemonic": "property soldier film number infant near update old private nerve aware crazy vicious move more dash find ghost move jeans rack daring call alpha",
+   "path": "1024h/0h/0h/0h/0h",
+   "nodes": [
+    {
+     "depth": 1,
+     "index": "1024h",
+     "k": "2a61ddcb68c03c6448ffa886119f3d75ba8996cbd450da687b6b80794ae24d82",
+     "c": "6213c10076c2e858a28a85785d38e85b5665914724ccaef30fc6e49ae31a0243"
+    },
+    {
+     "depth": 2,
+     "index": "0h",
+     "k": "b67193eba65975d8f99183504beb47cc41d1b473df269e617f08c2cad08cf35f",
+     "c": "1792cae8eff35d5ce5422253e0037e695e1dc17126e62546a0e0059fd506752f"
+    },
+    {
+     "depth": 3,
+     "index": "0h",
+     "k": "6c6f4f8eb953fa8d95ee1ce76c4b15a05df6bee655ad6a51f3680e9393a0ad80",
+     "c": "1494f528400dd0718fc2dc6017675373ed5360235f18eb656eadd0a80a6800ce"
+    },
+    {
+     "depth": 4,
+     "index": "0h",
+     "k": "96817358d7b50885ef7713d0e00f4ca9540e1cb86b14c348cb21f4fe7a2635a2",
+     "c": "b343d3c24846cc827cb8d892c8d61a7f74bf75479e0c46ff112c74fdd3c82c43"
+    },
+    {
+     "depth": 5,
+     "index": "0h",
+     "k": "0ad0178c44ee04d3734592866de2d96695f8ebdcb7315b874568daec13b91c88",
+     "c": "9e0ac0aa7b0a402fc6e7693f3fbd045f3e71524e29299e9873c641022621873d"
+    }
+   ],
+   "seed72": "0292f6e6695560381aceced4215e248bc10b35165b23e927a77533a567594ae7180a9c975f3094a609dc7c02e48d28333c146f989f0fa140caf558851b4ecb90659763c5ffcc5509",
+   "pubkey": "3c146f989f0fa140caf558851b4ecb90659763c5ffcc5509c5f9217e63e58c2b6673679549cdb6ee6ef92d6339d565c8",
+   "p2mr_leaf_script": "31013c146f989f0fa140caf558851b4ecb90659763c5ffcc5509c5f9217e63e58c2b6673679549cdb6ee6ef92d6339d565c8ac",
+   "root": "b0ac4e4b7ad693b8f81bc0e28be17f6dbc1abd0419a6d54926ea9998f0010783",
+   "address_main": "mnh1zkzkyujm666fm37qmcr3ghctldk7p40gyrxnd2jfxa2ve3uqpq7pshx7ayx"
+  },
+  {
+   "id": "random-B",
+   "entropy": "ac79d1594bb735273ba4d0ab328c41196f3921a3f1bd56ac32433bdb086f0818",
+   "mnemonic": "property soldier film number infant near update old private nerve aware crazy vicious move more dash find ghost move jeans rack daring call alpha",
+   "path": "1024h/0h/0h/0h/2147483647h",
+   "nodes": [
+    {
+     "depth": 1,
+     "index": "1024h",
+     "k": "2a61ddcb68c03c6448ffa886119f3d75ba8996cbd450da687b6b80794ae24d82",
+     "c": "6213c10076c2e858a28a85785d38e85b5665914724ccaef30fc6e49ae31a0243"
+    },
+    {
+     "depth": 2,
+     "index": "0h",
+     "k": "b67193eba65975d8f99183504beb47cc41d1b473df269e617f08c2cad08cf35f",
+     "c": "1792cae8eff35d5ce5422253e0037e695e1dc17126e62546a0e0059fd506752f"
+    },
+    {
+     "depth": 3,
+     "index": "0h",
+     "k": "6c6f4f8eb953fa8d95ee1ce76c4b15a05df6bee655ad6a51f3680e9393a0ad80",
+     "c": "1494f528400dd0718fc2dc6017675373ed5360235f18eb656eadd0a80a6800ce"
+    },
+    {
+     "depth": 4,
+     "index": "0h",
+     "k": "96817358d7b50885ef7713d0e00f4ca9540e1cb86b14c348cb21f4fe7a2635a2",
+     "c": "b343d3c24846cc827cb8d892c8d61a7f74bf75479e0c46ff112c74fdd3c82c43"
+    },
+    {
+     "depth": 5,
+     "index": "2147483647h",
+     "k": "7fcb5f28bdba57255cf5957a8654b36091a64403894ec646637409d3ff61788a",
+     "c": "5e85ed533565628f3a1de4dcb972af41203d56178db3078ee929b0ef706dc364"
+    }
+   ],
+   "seed72": "373965afca7a89fd690f66f22ab2c3125ac54e5e53488269d41a804fb1378d8d75672fcbe53f4aac06bdb78ead4a0c3bf833ee4d0469e5c04758d3115fb213e008ddcb93ba436d74",
+   "pubkey": "f833ee4d0469e5c04758d3115fb213e008ddcb93ba436d74af5b30a32dcea79d2a0706eb08d8cca65a3ce4730e7eade4",
+   "p2mr_leaf_script": "3101f833ee4d0469e5c04758d3115fb213e008ddcb93ba436d74af5b30a32dcea79d2a0706eb08d8cca65a3ce4730e7eade4ac",
+   "root": "1ebf3938fc27a452087c00308986e02bce7f8ab10a7dcbbb00c7071c0e498b7e",
+   "address_main": "mnh1zr6lnjw8uy7j9yzruqqcgnphq9088lz43pf7uhwcqcur3crjf3dlqr555n8"
+  },
+  {
+   "id": "random-C",
+   "entropy": "ac79d1594bb735273ba4d0ab328c41196f3921a3f1bd56ac32433bdb086f0818",
+   "mnemonic": "property soldier film number infant near update old private nerve aware crazy vicious move more dash find ghost move jeans rack daring call alpha",
+   "path": "1024h/0h/1h/0h/0h",
+   "nodes": [
+    {
+     "depth": 1,
+     "index": "1024h",
+     "k": "2a61ddcb68c03c6448ffa886119f3d75ba8996cbd450da687b6b80794ae24d82",
+     "c": "6213c10076c2e858a28a85785d38e85b5665914724ccaef30fc6e49ae31a0243"
+    },
+    {
+     "depth": 2,
+     "index": "0h",
+     "k": "b67193eba65975d8f99183504beb47cc41d1b473df269e617f08c2cad08cf35f",
+     "c": "1792cae8eff35d5ce5422253e0037e695e1dc17126e62546a0e0059fd506752f"
+    },
+    {
+     "depth": 3,
+     "index": "1h",
+     "k": "288aa1370d837059aaae97b2d197507a04c4803fae797d86a2a66fe1871ed30f",
+     "c": "6bdb143c325c8d2f1afd03d0bd4c4c8fa28087e0e40217ee6f133a346b7f0d9b"
+    },
+    {
+     "depth": 4,
+     "index": "0h",
+     "k": "b9deccd5dfaad8856086be927dd549ccf2ff65404d543e40a964aabd6f16bbef",
+     "c": "d0b83e6f83e665ef845a6f3774ad838b8835410e5971cb0250d2bd55620a1e48"
+    },
+    {
+     "depth": 5,
+     "index": "0h",
+     "k": "8ebdfbdb5094ec3bba54880e941284fffcedfe83cc298bc8a023d2ac1ef7620f",
+     "c": "aa9a123f5853486df10723c6702eb94486b1210bdf7f315a811c2f4d3d098176"
+    }
+   ],
+   "seed72": "1caa0ea175da415b53ad6632d55e7879b194c090766f46907f4a3f6d0bb1da430f3fff7b2d4aaa6e75bf9652de904d0531cdfc3f5298e3f5e164b0b8157aec285ce5efd27ef79b69",
+   "pubkey": "31cdfc3f5298e3f5e164b0b8157aec285ce5efd27ef79b69c30bd3f4d1b23f497b4b724421389a49dc01013370c44b38",
+   "p2mr_leaf_script": "310131cdfc3f5298e3f5e164b0b8157aec285ce5efd27ef79b69c30bd3f4d1b23f497b4b724421389a49dc01013370c44b38ac",
+   "root": "079b4444bcbdeaad3aeff85e445252ef60fe73160dc617a847f0654b5a8e1c0e",
+   "address_main": "mnh1zq7d5g39uhh426wh0lp0yg5jjaas0uuckphrp02z87pj5kk5wrs8q67ttlf"
+  },
+  {
+   "id": "random-D",
+   "entropy": "ac79d1594bb735273ba4d0ab328c41196f3921a3f1bd56ac32433bdb086f0818",
+   "mnemonic": "property soldier film number infant near update old private nerve aware crazy vicious move more dash find ghost move jeans rack daring call alpha",
+   "path": "1024h/0h/0h/1h/5h",
+   "nodes": [
+    {
+     "depth": 1,
+     "index": "1024h",
+     "k": "2a61ddcb68c03c6448ffa886119f3d75ba8996cbd450da687b6b80794ae24d82",
+     "c": "6213c10076c2e858a28a85785d38e85b5665914724ccaef30fc6e49ae31a0243"
+    },
+    {
+     "depth": 2,
+     "index": "0h",
+     "k": "b67193eba65975d8f99183504beb47cc41d1b473df269e617f08c2cad08cf35f",
+     "c": "1792cae8eff35d5ce5422253e0037e695e1dc17126e62546a0e0059fd506752f"
+    },
+    {
+     "depth": 3,
+     "index": "0h",
+     "k": "6c6f4f8eb953fa8d95ee1ce76c4b15a05df6bee655ad6a51f3680e9393a0ad80",
+     "c": "1494f528400dd0718fc2dc6017675373ed5360235f18eb656eadd0a80a6800ce"
+    },
+    {
+     "depth": 4,
+     "index": "1h",
+     "k": "2bf3cec85cdf82131003870b2289cc3a127cc4cad8a83a4c1be60cb3101c3aab",
+     "c": "b2dc744b9948ecb378430ba8a89dccfb91b356b07196569985373eb76e867d3a"
+    },
+    {
+     "depth": 5,
+     "index": "5h",
+     "k": "c6e245196d569a0834804727a867bde163eef2895a1cf796395f9536a83f9399",
+     "c": "8762ff8bfc8dfcdb1a1ead0dd4f5219a6e121d87cd8728d4b6cda075c63f46e8"
+    }
+   ],
+   "seed72": "55093cdd385c9431460de2e9191126c473edd7a3d3a94082bef806f7d8b8e428928ec6d22b4f6b729231c30ff596019023f45f8d9daf0bce0508624fc4dd07eac41154e61934a3f2",
+   "pubkey": "23f45f8d9daf0bce0508624fc4dd07eac41154e61934a3f2ad7e101e52e5d5d2b05a6c97b2b0e13381dce35be642b550",
+   "p2mr_leaf_script": "310123f45f8d9daf0bce0508624fc4dd07eac41154e61934a3f2ad7e101e52e5d5d2b05a6c97b2b0e13381dce35be642b550ac",
+   "root": "e3f5a68199e806544ec66f276f551d9775e17f1095f1d751547a0f271df55043",
+   "address_main": "mnh1zu066dqveaqr9gnkxdunk74gaja67zlcsjhcaw5250g8jw8042ppst0dcf0"
+  }
+ ],
+ "receive_mnhregtest": {
+  "entropy": "ac79d1594bb735273ba4d0ab328c41196f3921a3f1bd56ac32433bdb086f0818",
+  "mnemonic": "property soldier film number infant near update old private nerve aware crazy vicious move more dash find ghost move jeans rack daring call alpha",
+  "chain": "mnhregtest",
+  "path": "1024h/1h/0h/0h/*h",
+  "count": 1000,
+  "first20": [
+   "mnhrt1z6kgp0zpedea5322var2jll40hy84megwvj7f3q4spl3asmywp3aqc9jkup",
+   "mnhrt1zdfl4ttcmw5tkccl8esqcpulwk5s9m4zjzrputa38y4g3pc47ahxq75sav2",
+   "mnhrt1zq723pjx2rgwnszmlrmmn7n3s5hu0g00n7qk684kmtpvatyphax8saq2qpm",
+   "mnhrt1zyg43ngqyu4zmn2eqmazjh2qdtz7uylnwk40zx9hzatfddmefx5kqt32z0y",
+   "mnhrt1zznac3m0q7vkjsw23pkhzur3jtrg588m8qwn8ts5cfjj49r5mk2hsuxj5x6",
+   "mnhrt1z6e2w0df32hzrsn2svv4ugjy8k06ve840st7ah5n6xf5jwm7fsaxscdr508",
+   "mnhrt1zggkparmm58ctawxjf8yeqke62jfupw4etyh5sk9ucxql866f7lrsnln9py",
+   "mnhrt1zys63jdhfmzu9v66qmyt3yyq59z8eg5qtmhrd25waqacha0vhreyqc5se95",
+   "mnhrt1zqnjnxatu2ptn8qkmcs9d5w3ek7d3f6tpn6phkj4ht9k0xthlyk9syzxpzk",
+   "mnhrt1zp568yh4a3k8qyqpm4yyfe6t9e92y8y2jrfnmfz287caugqmkjmwq2qljyk",
+   "mnhrt1zlhfrslvgvey764k0khl49vcjy0xa0v5u32k7jjla50cn9smyhpes8e6dur",
+   "mnhrt1zrtu5569wqatc4ezrtlm46gwwk46myswntcc3knayn8sqc5g9ymxq6nkqxe",
+   "mnhrt1zcvrvwtdzrze8jjyvfc4kst8redwxdnq5x3s288g2ae9q660dunyslzex49",
+   "mnhrt1zp2c9626dzfm5z2cdyrdm2slksp4lunztpf4a8p62anm38ykdeq6sy5d53r",
+   "mnhrt1zca06y42l3j5cwc0ahsa2rpxsz7ncshnpstesjys8r379ag2k4weq0p0g95",
+   "mnhrt1zfma7zxa6cf3d4pdrda93s0yqysfdk7pvxfw69f2u20tr6p6efhlqjmkvg6",
+   "mnhrt1zuu4wp3xw7azx44ft9q8spfjkcf7e4cj4vzuhknppffl8tmdf35hsj8htyp",
+   "mnhrt1zhu47ynl6nqkkwgpqg28ume2n6m3trvkely6wgeew3p53hr2sak6qdp7qx2",
+   "mnhrt1z3x4zl0l77c85m0avgzsjjazuk2tmljxhgha2upluuc67rkwmtrusn0y6xp",
+   "mnhrt1zhy8l34qa8uxm3l7l4kepj2y40ma79y7u562gfgrrzj56urnzkpes4ggn5c"
+  ],
+  "list_sha256": "bb12cbdee58e2ff5ac8cec45aacd6113e6ebb393e5f31d2a82c3a43c9f6107cb"
+ },
+ "negatives": {
+  "pbkdf2_alternative_address_main": "mnh1zqn50rds27k25wtpvfsyxp7gla5pt999wxy2j4g3wgguhugt3g90senm5ax",
+  "pbkdf2_alternative_master_main": "29BWKBt26YgGuLYkCZjRKLE8dXirkVseiaUoSF8QfoABuC5ubvbanv3AX7K1Uf992xtn6tAxEYC2cTZ2NUkrxhy7fohEPRgA8j8",
+  "wrong_checksum_phrase": "property soldier film number infant near update old private nerve aware crazy vicious move more dash find ghost move jeans rack daring call already",
+  "twenty_three_words": "property soldier film number infant near update old private nerve aware crazy vicious move more dash find ghost move jeans rack daring call",
+  "main_master_refused_on_test_chain": "29BWKBTw3FTocvmLF8LTW9jYk3u7fhiHrcENUV2M5fc1rxdJEFUPcXRAqoy2p8oZeXHLStzSu4tLLtrudRAzax16jnCjqMJQwgn",
+  "unhardened_path_refused": "1024h/0h/0h/0h/*"
+ }
+}

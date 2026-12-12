@@ -1,0 +1,22 @@
+{
+  "chain": "test",
+  "test_chain": true,
+  "genesis": "00000141eca2f0bd7e6d59a19f8b8d3520b37fb9580f46bdae0bb5fc03c9c57b",
+  "subsidy_halving_interval": 210000,
+  "pow": {
+    "limit": "000001ffff000000000000000000000000000000000000000000000000000000",
+    "target_spacing": 600,
+    "difficulty_retarget_interval": 2016,
+    "mindiff_blocks": "no"
+  },
+  "net": {
+    "default_port": 29335,
+    "magic": "d4cec8d1",
+    "dns_seeds": [
+      "seed.testnet.menhir-network.com."
+    ]
+  },
+  "addresses": {
+    "bech32_hrp": "tmnh"
+  }
+}

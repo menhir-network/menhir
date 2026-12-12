@@ -1,0 +1,8 @@
+# The fast Python suites of contrib/menhir: ctest runs each one through run-python-suite.sh, one test per suite, with the
+# label menhir-python. The slow ones are in python-suites-slow.txt. check_python_gate.py (ctest: menhir_python_gate) fails
+# when a suite is in neither list or in both.
+contrib/menhir/crash_recovery_test.py
+contrib/menhir/test_stratum_aux.py
+contrib/menhir/test_stratum_payout.py
+contrib/menhir/test_stratum_vardiff.py
+contrib/menhir/test_mining_guide.py
